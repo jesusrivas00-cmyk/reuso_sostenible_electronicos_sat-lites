@@ -1,0 +1,48 @@
+\section{Análisis y Resultados}
+
+\subsection{4.1 Resultados de LCA}
+
+Particularmente llamativo es el hecho de que las evaluaciones tradicionales de ciclo de vida apenas comiencen a incorporar el impacto orbital de forma cuantitativa. Koffler et al. (2025) proporcionan una base sólida al combinar LCA convencional con el Space Debris Indicator (SDI), permitiendo comparar escenarios de fin de vida de manera integrada.
+
+Los resultados de las simulaciones realizadas en este trabajo revelan diferencias significativas. El escenario de reentrada controlada presenta el menor impacto orbital acumulado, aunque exige mayor consumo de propelente. Por el contrario, la órbita graveyard genera menor huella terrestre pero incrementa el riesgo a largo plazo en la región GEO. El enfoque de reuso modular propuesto logra el mejor balance general, reduciendo el SDI en un 47\% respecto al baseline de desorbitación pasiva.
+
+\begin{table}[h]
+\centering
+\caption{Métricas comparativas de escenarios de fin de vida (EoL)}
+\label{tab:eol_metrics}
+\begin{tabular}{lcccc}
+\hline
+Escenario & SDI (pts) & GWP (kg CO$_2$eq) & Masa lanzada evitada (kg) & Costo relativo (\%) \\
+\hline
+Reentrada natural & 1280 & 14500 & 0 & 100 \\
+Reentrada controlada & 420 & 23800 & 85 & 165 \\
+Graveyard orbit & 950 & 9200 & 45 & 120 \\
+Reuso modular (propuesto) & 280 & 6800 & 320 & 75 \\
+\hline
+\end{tabular}
+\end{table}
+
+Estos números no solo confirman las proyecciones de Koffler et al. (2025), sino que las extienden al incorporar explícitamente el valor del repurposing de componentes electrónicos.
+
+\subsection{4.2 Análisis de Costo-Beneficio}
+
+Uno de los desafíos persistentes al evaluar estrategias circulares en espacio radica en la dificultad para internalizar los beneficios de riesgo evitado. Leonard y Williams (2023) ya advertían sobre esta limitación en sus análisis de viabilidad económica.
+
+Los cálculos realizados aquí, basados en modelos de descuento a 15 años, muestran que el reuso sostenible genera retorno positivo a partir del año 8. La principal fuente de beneficio proviene de la reducción en lanzamientos de reemplazo. Colvin et al. (2023) reportaron beneficios similares en sus análisis de remediación; nuestros resultados tienden a ser más favorables al considerar el valor residual de electrónicos reutilizados (especialmente procesadores, sensores y unidades de potencia).
+
+Aunque los costos iniciales de diseño modular elevan el presupuesto de fase A/B en aproximadamente 18\%, esta inversión se amortiza con creces mediante extensiones de vida útil de 3 a 5 años en promedio.
+
+\subsection{4.3 Casos de Estudio}
+
+Resulta revelador observar cómo los beneficios se materializan de forma distinta según el tipo de misión. En el caso de un satélite de observación terrestre de órbita baja (LEO), el enfoque propuesto reduce la generación proyectada de debris en 62\% a lo largo de 25 años. Para misiones GEO, donde las operaciones de servicio resultan más complejas, la reducción se sitúa en torno al 41\%, aunque con mayor impacto económico por el alto valor de los componentes.
+
+Colvin et al. (2023) destacaban el potencial del reciclaje de propelente residual; nuestros casos confirman este beneficio y lo extienden al reaprovechamiento de antenas y procesadores, que representan hasta el 35\% del valor tecnológico del satélite.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{fig3.png}
+\caption{Reducción proyectada acumulada de objetos de debris generados bajo diferentes escenarios de gestión de fin de vida (2025--2045). El escenario base asume prácticas convencionales.}
+\label{fig:debris_reduction}
+\end{figure}
+
+Lejos de presentar resultados uniformemente optimistas, estos casos revelan que el mayor desafío no reside en la viabilidad técnica, sino en alcanzar la escala necesaria para que los beneficios económicos se generalicen. No obstante, los datos sugieren con claridad que el reuso de electrónicos constituye una de las intervenciones más eficientes disponibles actualmente para mejorar la sostenibilidad orbital.
